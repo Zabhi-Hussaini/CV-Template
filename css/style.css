@@ -7,6 +7,12 @@ body {
     font-family: sans-serif;
 }
 
+hr {
+    width: 70%;
+    margin-left: 0;
+    border: 1px solid black;
+}
+
 h4 {
     color: green;
 }
